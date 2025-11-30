@@ -1,0 +1,181 @@
+.app {
+  min-height: 100vh;
+  width: 100vw; 
+  transition: all 0.3s ease;
+  padding: 20px;
+  box-sizing: border-box; 
+  overflow-x: hidden; 
+  max-width: 100%; 
+}
+
+.light {
+  background: linear-gradient(135deg, #74b9ff, #0984e3);
+  color: #2d3436;
+}
+
+.dark {
+  background: linear-gradient(135deg, #2d3436, #636e72);
+  color: #dfe6e9;
+}
+
+.appHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.appHeader h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.themeToggle {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.themeToggle:hover {
+  transform: scale(1.1);
+}
+
+.mainContent {
+  display: flex;
+  justify-content: center;
+}
+
+.weatherCard {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  min-width: 300px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.temperature {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.description {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+.loading {
+  font-size: 1.2rem;
+  opacity: 0.8;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.error {
+  color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+.details {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+}
+
+.details div {
+  margin: 8px 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+
+
+.cityHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.cityHeader h2 {
+  margin: 0;
+}
+
+.favoriteBtn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.favoriteBtn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+.favoriteBtn:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.favorited {
+  color: #ffd700;
+}
+
+* {
+  max-width: 100%;
+}
+
+
+
+
+.themeBtn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+  position: absolute;
+  right: 0;
+  top: 0;
+  margin: 30px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.themeBtn:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.3);
+}
